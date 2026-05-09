@@ -16,7 +16,7 @@ langchain-core==1.2.11
 langchain-community==0.3.31
 langchain-openai==1.1.7
 langchain-ollama==1.0.1
-langchain-text-splitters==0.3.11
+langchain-text-splitters==1.1.2
 langchain-chroma==0.2.3
 openai==2.16.0
 tiktoken==0.12.0
