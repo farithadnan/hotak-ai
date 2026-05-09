@@ -28,6 +28,6 @@ chromadb==0.6.3
 pypdf==6.9.1
 python-docx==1.2.0
 beautifulsoup4==4.14.3
-lxml==6.0.2
+lxml==6.1.0
 requests==2.32.5
 httpx==0.28.1
