@@ -11,7 +11,7 @@ psycopg2-binary==2.9.10
 python-dotenv==1.2.1
 
 # LLM / LangChain
-langchain==1.2.8
+langchain==1.3.9
 langchain-core==1.2.11
 langchain-community==0.3.31
 langchain-openai==1.1.7
